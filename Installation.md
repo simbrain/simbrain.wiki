@@ -12,7 +12,7 @@ In steps:
   1. Open up the Simbrain folder.
   1. Open up Terminal (for MAC) or Command Prompt (for PC). 
     * In Terminal or Command Prompt, CD to the Simbrain folder.
-    * Insert the following text: ant build. WIth this step, a "build" folder show appear in the Simbrain folder. 
+    * Insert the following text into the window: ant build. With this step, a "build" folder show appear in the Simbrain folder. 
   1. Open the "build" folder up --> main --> Simbrain.jar. The Simbrain Desktop should appear and you are ready to go.
 
 # Gotchas #
