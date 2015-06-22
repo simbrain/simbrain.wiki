@@ -10,7 +10,10 @@ In steps:
     * On PC's right click on the file and select "extract".   Do not double-click because that will  often just "view" what's in the zipped file, and can  mislead people when they thin, they are broswing a regular folder.
     * [Here](http://netforbeginners.about.com/od/downloadingfiles/f/how-zip-files-work.htm) is more information on zip files.
   1. Open up the Simbrain folder.
-  1. Double click on the Simbrain.jar file.  The Simbrain Desktop should appear and you are ready to go.
+  1. Open up Terminal (for MAC) or Command Prompt (for PC). 
+    * In Terminal or Command Prompt, CD to the Simbrain folder.
+    * Insert the following text: ant build. WIth this step, a "build" folder show appear in the Simbrain folder. 
+  1. Open the "build" folder up --> main --> Simbrain.jar. The Simbrain Desktop should appear and you are ready to go.
 
 # Gotchas #
 
