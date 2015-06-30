@@ -1,11 +1,19 @@
 # Welcome to the simbrain wiki!
 
-The current Simbrain 3.0 documentation is [here](http://simbrain.net/Documentation/docs/SimbrainDocs.html)
+## Basic Docs
 
-The old exported wiki is here: https://github.com/simbrain/simbrain/tree/wiki
+The current Simbrain 3.0 documentation is [here](http://simbrain.net/Documentation/docs/SimbrainDocs.html).
 
-Some [[development notes |Simbrain-Development-Configuration-Notes]] 
+For information on installing Simbrain, see [[these installation notes | installation]].
+
+## Development notes
+
+Information on [[running from source | Running-from-source]].
+
+Some [[development notes |Configuring-Development-Environment]].
 
 Information on [[adding new networks |Adding-a-New-Network-Type]] (and other components).
 
+## Archival
 
+The old exported wiki is here: https://github.com/simbrain/simbrain/tree/wiki
