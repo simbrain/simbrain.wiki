@@ -31,17 +31,7 @@ Extract zip file.  You will end up with an ant folder.  Installation simply corr
 
 See: http://ant.apache.org/manual/install.html
 
-## Git ##
-
-Todo
-
-## Getting the Code ##
-
-Todo
-
-## Note for Mac Users ##
-
-On Mac, it is much easier to install ant and subversion using brew (or apt-get, but that has not been tested).  To install brew, go here, and scroll to the bottom:
+On Mac, it is much easier to install ant using brew (or apt-get, but that has not been tested).  To install brew, go here, and scroll to the bottom:
 
 [http://brew.sh/](http://brew.sh/)
 
@@ -51,7 +41,13 @@ With your terminal still open, enter the following to install ant and subversion
 brew install ant
 ```
 
-It's that easy!  Perhaps javac can also be installed this way (let us now if it can).
+## Git ##
+
+Information on installing git is here: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+
+## Getting the Code ##
+
+Go to the main git Simbrain page, https://github.com/simbrain/simbrain, and then either click the "Clone in Desktop" button or use the https address given to clone from the command line.  Once it's cloned, go to that directory in a terminal or command line window and then follow the directions above (basically enter "ant run). 
 
 ## Setting environment variables ##
 
