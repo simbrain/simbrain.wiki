@@ -10,7 +10,7 @@ For information on installing Simbrain, see [[these installation notes | install
 
 Information on [[running from source | Running-from-source]].
 
-Some [[development notes |Configuring-Development-Environment]].
+Some notes on [[setting up your development environment |Configuring-Development-Environment]].
 
 Information on [[adding new networks |Adding-a-New-Network-Type]] (and other components).
 
