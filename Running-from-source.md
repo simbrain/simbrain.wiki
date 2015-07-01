@@ -47,7 +47,15 @@ Information on installing git is here: https://git-scm.com/book/en/v2/Getting-St
 
 ## Getting the Code ##
 
-Go to the main git Simbrain page, https://github.com/simbrain/simbrain, and then either click the "Clone in Desktop" button or use the https address given to clone from the command line.  Once it's cloned, go to that directory in a terminal or command line window and then follow the directions above (basically enter "ant run). 
+If you're using the GUI, go to the main git Simbrain page, https://github.com/simbrain/simbrain, and click the "Clone in Desktop" button.
+
+If you're running from a command line, enter
+
+```
+git clone https://github.com/simbrain/simbrain.git
+```
+
+use the https address given to clone from the command line.  Once it's cloned, go to that directory in a terminal or command line window and then follow the directions above (basically enter "ant run"). 
 
 ## Setting environment variables ##
 
