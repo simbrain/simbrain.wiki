@@ -73,4 +73,4 @@ For Windows users, the JAVA\_HOME system variable must be set in order for ant t
   1. Right click on my computer then go to properties.
   1. Select the advanced tab (for Vista click the advanced system properties menu and click the advanced tab).
   1. Under the system variables check to see if there is a JAVA\_HOME variable.  If not, click the new button and enter JAVA\_HOME for the variable name.
-  1. Enter the path the jdk folder (ex C:\Program Files\jdk) for the variable value.
+  1. Enter the path the jdk folder (ex C:\Program Files\java\jdk) for the variable value.
