@@ -1,6 +1,15 @@
 # Introduction #
 
-This page is for those who want to contribute to Simbrain development. Notes for Eclipse users are below.   You will also need to use checkstyle, a program we use to ensure code consistency.    Of course, you will also need to contact an administrator to become a project member  before you can commit changes.
+This page is for those who want to contribute to Simbrain development. Notes for Eclipse and Intellij users are below.   You will also need to use checkstyle, a program we use to ensure code consistency.    Of course, you will also need to contact an administrator to become a project member  before you can commit changes.
+
+## Intellij Configuration ##
+
+* Import Project
+* Choose local copy of Simbrain directory
+* Select "Create project from existing sources"
+* Click through the defaults
+* Once the project has been created, in `File > Project Structure...`, be sure to check the appropriate java versions (currently 1.7, but 1.8 soon)
+* To run for the first time go to Run > Run... > Edit Configurations, select Application, click the plus sig, and select Splasher as the main class. 
 
 ## Eclipse Compile Error Note ##
 
