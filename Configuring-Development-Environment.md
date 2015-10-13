@@ -11,7 +11,7 @@ This page is for those who want to contribute to Simbrain development. Notes for
 * Once the project has been created, in `File > Project Structure...`, be sure to check the appropriate java versions (currently 1.7, but 1.8 soon)
 * To run for the first time go to Run > Run... > Edit Configurations, select Application, click the plus sig, and select Splasher as the main class. 
 
-## Install Intellij Checkstyle ## 
+## Install Intellij Checkstyle
 
 *Click 'Intellij IDEA' > Preferences and then select 'Plugin' on the left side bar.
 *Click on 'Browse Repositories' and on the window type Checkstyle and click to install the 'Checkstyle-IDEA' plugin. Then restart.
