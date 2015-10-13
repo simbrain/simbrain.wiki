@@ -11,6 +11,14 @@ This page is for those who want to contribute to Simbrain development. Notes for
 * Once the project has been created, in `File > Project Structure...`, be sure to check the appropriate java versions (currently 1.7, but 1.8 soon)
 * To run for the first time go to Run > Run... > Edit Configurations, select Application, click the plus sig, and select Splasher as the main class. 
 
+## Install Intellij Checkstyle ## 
+
+*Click 'Intellij IDEA' > Preferences and then select 'Plugin' on the left side bar.
+*Click on 'Browse Repositories' and on the window type Checkstyle and click to install the 'Checkstyle-IDEA' plugin. Then restart.
+*Open the Preferences window and click on 'Other Settings' > Checkstyle on the left side bar. 
+*Select 'Use local Checkstyle file' button and browse to 'etc/checkstyle.xml' and click OK. 
+*Enter 'Simbrain Checkstyle' as a description and click Next and on the following screen click Finish. 
+
 ## Eclipse Compile Error Note ##
 
 For some reason OSCWorld and 3dWorld are sometimes added to a new Simbrain project in an incorrect state.   To fix this go to Project > Properties > Source and remove everything but simbrain/src; also make sure that the "Excluded list" in the drop-down menu is empty.
