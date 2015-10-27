@@ -14,6 +14,8 @@ Some notes on [[setting up your development environment |Configuring-Development
 
 Information on [[adding new networks |Adding-a-New-Network-Type]] (and other components).
 
+API Docs: http://simbrain.net/Documentation/apidocs/index.html
+
 ## Archival
 
 The old exported wiki is here: https://github.com/simbrain/simbrain/tree/wiki
