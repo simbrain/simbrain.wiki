@@ -13,11 +13,13 @@ This page is for those who want to contribute to Simbrain development. Notes for
 
 ## Install Intellij Checkstyle
 
-*Click 'Intellij IDEA' > Preferences and then select 'Plugin' on the left side bar.
-*Click on 'Browse Repositories' and on the window type Checkstyle and click to install the 'Checkstyle-IDEA' plugin. Then restart.
-*Open the Preferences window and click on 'Other Settings' > Checkstyle on the left side bar. 
-*Select 'Use local Checkstyle file' button and browse to 'etc/checkstyle.xml' and click OK. 
-*Enter 'Simbrain Checkstyle' as a description and click Next and on the following screen click Finish. 
+* Click 'Intellij IDEA' > Preferences and then select 'Plugin' on the left side bar.
+* Click on 'Browse Repositories' and type Checkstyle 
+* A button appears that lets you install the 'Checkstyle-IDEA' plugin and restart.
+* Open the Preferences window and click on 'Other Settings' > Checkstyle on the left side bar. 
+* Select 'Use local Checkstyle file' button and browse to 'etc/checkstyle.xml' and click OK. 
+* Enter 'Simbrain Checkstyle' as a description and click Next 
+* Also see https://github.com/jshiell/checkstyle-idea and https://www.jetbrains.com/idea/help/accessing-inspection-settings.html
 
 ## Eclipse Compile Error Note ##
 
