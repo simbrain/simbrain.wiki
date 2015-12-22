@@ -12,7 +12,7 @@ Information on [[running from source | Running-from-source]].
 
 Some notes on [[setting up your development environment |Configuring-Development-Environment]].
 
-Information on [[adding new networks |Adding-a-New-Network-Type]] (and other components).
+Information on [[adding new networks, neurons, etc. |Adding-new-Network-Types,-Neuron-Types,-etc.]] (and other components).
 
 API Docs: http://simbrain.net/Documentation/apidocs/index.html
 
