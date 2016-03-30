@@ -1,7 +1,7 @@
 # Adding a new neuron type
 (This is based on the current code repository, which includes changes that have not made it in to the new release).  
 
-Adding new neuron types to Simbrain is now quite easy.   Simply create an appropriate neuron rule class, and a panel class to represent it (and add one more line of code, and documentation).   The rule and panel classes follow a fairly straightforward pattern that is easy to learn by example.  See, for example [LinearRule.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/neuron_update_rules/LinearRule.java)and [LinearRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/rule_panels/LinearRulePanel.java).
+Adding new neuron types to Simbrain is now quite easy.   Simply create an appropriate neuron rule class, and a panel class to represent it (and add one more line of code, and documentation).   The rule and panel classes follow a fairly straightforward pattern that is easy to learn by example.  See, for example [LinearRule.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/neuron_update_rules/LinearRule.java) and [LinearRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/rule_panels/LinearRulePanel.java).
 
 There are four steps to creating a new neuron type:
 
