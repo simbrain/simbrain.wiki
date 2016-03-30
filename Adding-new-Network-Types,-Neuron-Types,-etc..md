@@ -13,7 +13,7 @@ There are four steps to creating a new neuron type:
 
 4. Add a documentation page and links to it in [docs.Pages.Network]  (https://github.com/simbrain/simbrain/tree/master/docs/Pages/Network) and the `neuron` subdirectory.  The name of the html document must match the name of the neuron rule in order for the "doc" button to work in the neuron dialog.  The pattern is easy to explain by example: linearRule.java maps to Linear.html.
 
-The process is the same for activity generators.  It is not yet similar for adding new synapse types (the refactor that produced these has not yet been carried over to synapses).
+The process is the same for activity generators.  It is not yet similar for adding new synapse types (the refactor that produced these has not yet been carried over to synapses; see issue https://github.com/simbrain/simbrain/issues/30).
 
 # Adding a new network type
 
