@@ -1,21 +1,25 @@
 # Adding a new neuron type
-(This is based on the current code repository, which includes changes that have not made it in to the new release).  
+_(Note: this is based on the current code in the repository, which has not yet been folded in to a new release)._
 
-Adding new neuron types to Simbrain is now quite easy.   Simply create an appropriate neuron rule class, and a panel class to represent it (and add one more line of code, and documentation).   The rule and panel classes follow a fairly straightforward pattern that is easy to learn by example.  See, for example [LinearRule.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/neuron_update_rules/LinearRule.java) and [LinearRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/rule_panels/LinearRulePanel.java).
+Adding new neuron types is just a matter of creating a neuron rule class, and a panel class to represent that neuron rule.  The overall pattern is pretty easy to pick up by example.  See, e.g,  [LinearRule.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/neuron_update_rules/LinearRule.java) and [LinearRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/rule_panels/LinearRulePanel.java).
 
 There are four steps to creating a new neuron type:
 
 1. Create the neuron rule class in the [network.neuron_update_rules](https://github.com/simbrain/simbrain/tree/master/src/org/simbrain/network/neuron_update_rules) package.  You can copy and paste an existing class (e.g. `LinearRule.java`) that is similar to the one you want to create.
 
-2. Make a rule panel in the [network.gui.dialogs.neuron.rules_panels](https://github.com/simbrain/simbrain/tree/master/src/org/simbrain/network/gui/dialogs/neuron/rule_panels) package.  This is used in the neuron creation and edit dialogs.  The panel is handled by creating special property editor text fields and drop down boxes which automatically take care of editing potentially inconsistent sets of neurons.  Once these components are created they can simply be laid out as you wish and the [AbstractNeuronRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/AbstractNeuronRulePanel.java) takes care of the rest.   If the neuron is a noisy neuron the AbstractNeuronPanel also provides a panel and choicebox by default.  See [LinearRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/rule_panels/LinearRulePanel.java) 
+2. Make a rule panel in the [network.gui.dialogs.neuron.rules_panels](https://github.com/simbrain/simbrain/tree/master/src/org/simbrain/network/gui/dialogs/neuron/rule_panels) package.  This is used in the neuron creation and edit dialogs.  The basic workflow is that you create special property editor component (text fields and drop down boxes) which automatically handle issues relating to inconsistent sets of neurons.  Once these components are created they can simply be laid out as you wish. The [AbstractNeuronRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/AbstractNeuronRulePanel.java) takes care of the rest.   _Note_: If the neuron is a noisy neuron, you must use the components provided by the AbstractNeuronPanel: a noise generator panel and "addNoise" dropdown.  See [LinearRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/rule_panels/LinearRulePanel.java) 
 
-3. Update the list of neuron types and their associations with rule panels in [UpdateRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/UpdateRulePanel.java).
+3. Update the list of neuron-rule / neuron-panel associations in [UpdateRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/UpdateRulePanel.java).  It's easy to find the relevant code and follow the pattern. Be sure to put your code in the right place alphabetically so it shows up in the proper place on the dropdown!
 
-4. Add a documentation page and links to it in [docs.Pages.Network]  (https://github.com/simbrain/simbrain/tree/master/docs/Pages/Network) and the `neuron` subdirectory.  The name of the html document must match the name of the neuron rule in order for the "doc" button to work in the neuron dialog.  The pattern is easy to explain by example: linearRule.java maps to Linear.html.
+4. Add a documentation page for the new neuron type in `{Simbrain_home}/docs/Pages/Network/neuron`, and add a link to that page in [docs.Pages.Network]  (https://github.com/simbrain/simbrain/tree/master/docs/Pages/Network).  The name of the html document must match the name of the neuron rule in order for the `help` button to work in the neuron dialog.  For example `LinearRule.java` maps to a doc page called `Linear.html`.
 
-The process is the same for activity generators.  It is not yet similar for adding new synapse types (the refactor that produced these has not yet been carried over to synapses; see issue https://github.com/simbrain/simbrain/issues/30).
+The process is the same for activity generators. 
 
-# Adding a new network type
+# Adding a new synapse type
+
+Adding new synapse types is a bit more involved since the  refactor that made adding new neuron types easy has not yet been carried over to synapses; see issue https://github.com/simbrain/simbrain/issues/30.  If you are anxious for this, add a comment there.
+
+# Adding a new subnetwork type
 
 Here is an example of adding a new network type to Simbrain.
 
