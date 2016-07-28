@@ -41,23 +41,23 @@ Finally, restart eclipse when prompted to do so by clicking Yes in the dialog bo
 
 ### Configure eclipse checkstyle ###
 
-Right click on the Simbrain project in the package explorer and select Properties and click on Checkstyle in the left frame.
+Right click on the Simbrain project in the package explorer, select Properties, and click on Checkstyle
 
-Select the "Local Check Configurations" tab, and click on New.
+Select the `Local Check Configurations` tab, and click on New.
 
-Select External Configuration File from the Type:  drop down menu.
+Select `External Configuration File` from the drop down menu.
 
 Enter a name for the configuration such as "Simbrain Checkstyle"
 
 Click on Browse and locate the  Simbrain\_Root/etc/checkstyle.xml file and click OK.
 
-Click on OK and then select Main and select the configuration file that was just imported (e.g. "Simbrain Checkstyle - (Local)") (Note: if the window size is too small, use the scroll bar to scroll to the top of the checkstyle frame.)
+Click on OK and then select Main and select the configuration file that was just imported (e.g. "Simbrain Checkstyle - (Local)") 
 
 Finally click the check box labeled Checkstyle active for this project to activate checkstyle and click OK to accept the settings. Eclipse will now ask to rebuild the project, click OK and any outstanding checkstyle errors will now be displayed.
 
 ### Configure Eclipse to fix checkstyle errors ###
 
-One quick way to fix checkstyle formatting  errors is to invokoke the format command.
+One quick way to fix checkstyle formatting  errors is to invoke the format command.
 
 This still does not solve trailing whitespace problems, and in fact adds some trailing whitespace that checkstyle will complain about.  A quick way to fix this is by adding a key binding so that control-R calls the eclipse command "Remove Trailing Whitespace".  Here are the steps:
 
