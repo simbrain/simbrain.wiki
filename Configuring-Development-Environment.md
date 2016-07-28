@@ -73,28 +73,18 @@ http://blog.dotkam.com/2007/03/21/changing-tabs-to-spaces-in-eclipse/
 
 ## Log4J ##
 
-### Import log4j JAR into project ###
+### Get Log4j on the classpath ###
 
-Right click on the project and select "properties" from the menu.
+The log4j properties file has to be on the classpath when you run Simbrain.
 
-Select "Java Build Path" from the frame on the left and then Libraries from the right frame.
+In eclipse, click on the "Run" menu then go to "Run Configurations."   Then 
 
-Make sure that the log4j jar file is listed. If it is not listed, add it to the build path by clicking on "Add JARs..." then selecting it from the "lib" directory within the build project. After the JAR is verified to be in the build path, click "Ok"
-
-### Configure log4j ###
-
-Click on the "Run" menu then go to "Run Configurations"   From here there are two cases:
-
-(If Running Simbrain for the first time, you must create a run configuration.  Double click on "Java Application" in the left frame. Change the name to something like "Simbrain" or some other descriptive term. Next under "Project:" heading click "Browse" and select the Simbrain project folder. Then under the "Main class:" heading type "org.simbrain.workspace.gui.Splasher")
-
-### Import log4j properties file ###
-
-Assuming the Simbrain run configuration is selected from the left frame:
-
-  1. Select "Classpath" from the right frame and click on "User Entries" in the main panel
-  1. Click on the "Advanced" button on the right
-  1. Select "Add Folders" in the dialog and click "OK,"
-  1. Select the "etc" folder within the project directory. Click "OK" then "Apply" and run the project.
+  1. Click on the "Classpath" tab
+  1. Select the "user entries" icon
+  1. Click on the "Advanced" button
+  1. Select "Add Folders"
+  1. Select the "etc" folder within the project directory.
+  1. Click "OK" then "Apply" and run the project.
 
 ### Configure log4j file ###
 
