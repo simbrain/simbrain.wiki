@@ -55,7 +55,7 @@ Click on OK and then select Main and select the configuration file that was just
 
 Finally click the check box labeled Checkstyle active for this project to activate checkstyle and click OK to accept the settings. Eclipse will now ask to rebuild the project, click OK and any outstanding checkstyle errors will now be displayed.
 
-### Configure Eclipse to fix checkstyle errors ###
+### Other Checkstyle in Eclipse Notes ###
 
 One quick way to fix checkstyle formatting  errors is to invoke the format command.
 
@@ -67,9 +67,11 @@ This still does not solve trailing whitespace problems, and in fact adds some tr
 
 With these two steps you can easily clear up a lot of checkstyle errors quickly, by doing invoking the format command (control-shift-F) then remove trailing white space (control-R).
 
-Also, note that since our checkstyle requires spaces, this may have to be changed in older versions of  Eclipse.  Here's an entry on how to do it:
+Note that since our checkstyle requires spaces, this may have to be changed in older versions of  Eclipse.  Here's an entry on how to do it:
 
 http://blog.dotkam.com/2007/03/21/changing-tabs-to-spaces-in-eclipse/
+
+Note that although we have allowMissingPropertyJavadoc	set to true (so that getters and setters don't need javadocs), that eclipse has its own warning system that must be disabled.  See "Java Compiler Javadoc Preferences"
 
 ## Log4J ##
 
