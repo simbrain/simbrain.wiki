@@ -28,6 +28,6 @@ Here is an example of adding a new network type to Simbrain.
 
 3. Add appropriate code to [NetworkActionManager.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/NetworkActionManager.java), in particular the method `getNewNetworkActions()`.   This will make the network type actually show up in the Simbrain GUI.  
 
-4. If custom menu items or interaction box display are needed add a class to package [subnetworkNodes](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/nodes/subnetworkNodes). Then update the `createSubnetworkNode` method in [NetworkPanel](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/NetworkPanel.java)
+4. If custom menu items or interaction box display are needed add a class to package [subnetworkNodes](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/nodes/subnetworkNodes). Then update the `createSubnetworkNode` method in [NetworkPanel](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/NetworkPanel.java)
 
 5. Add a documentation page and links to it in [docs.Pages.Network] (https://github.com/simbrain/simbrain/tree/master/docs/Pages/Network).
