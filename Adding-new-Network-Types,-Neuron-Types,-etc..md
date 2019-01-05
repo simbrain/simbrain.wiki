@@ -1,3 +1,5 @@
+(**Note** that with the next major release this will get even easier, since property editors are now handled using annotations. At that point, step 2 below will essentially be removed.  It seems unlikely that many people will want to add neuron and synapse types to the current Simbrain, so until 3.1 is released this page is in a sense defunct, though it can still serve as a useful reference.)
+
 # Adding a new neuron type
 
 Adding new neuron types is just a matter of creating a neuron rule class, and a panel class to represent that neuron rule.  The overall pattern is pretty easy to pick up by example.  See, e.g,  [LinearRule.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/neuron_update_rules/LinearRule.java) and [LinearRulePanel.java](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/network/gui/dialogs/neuron/rule_panels/LinearRulePanel.java).
