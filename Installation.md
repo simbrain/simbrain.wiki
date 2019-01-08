@@ -4,7 +4,7 @@ Installing Simbrain is pretty simple: just download, unzip, and double-click on 
 
 In steps:
 
-  1. Download the simbrain .zip file (e.g. [here](http://simbrain.net/Downloads/downloads_main.html))
+  1. Download the simbrain .zip file [here](http://simbrain.net/Downloads/downloads_main.html)
   1. Uncompress the .zip file.
     * On Macs just double click on the .zip file.  A regular Simbrain folder will appear.
     * On PC's right click on the file and select "extract".   Do not double-click because that will  often just "view" what's in the zipped file, and can  mislead people when they thin, they are broswing a regular folder.
