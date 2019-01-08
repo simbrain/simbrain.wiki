@@ -6,11 +6,17 @@ The current Simbrain 3.0 documentation is [here](http://simbrain.net/Documentati
 
 For information on installing Simbrain, see [[these installation notes | installation]].
 
-## Development notes
+## Running from source
 
 Information on [[running from source | Running-from-source]].
 
 Some notes on [[setting up your IDE |Configuring-Development-Environment]].
+
+## Custom simulations
+
+Creating a [[custom simulation | Creating a Custom Simulation]]
+
+## Developer Notes
 
 Information on [[adding new networks, neurons, etc. |Adding-new-Network-Types,-Neuron-Types,-etc.]] (and other components).
 
