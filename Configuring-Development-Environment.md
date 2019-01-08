@@ -1,17 +1,23 @@
 # Introduction #
 
-This page is for those who want to contribute to Simbrain development. Notes for Eclipse and Intellij users are below.   You will also need to use checkstyle, a program we use to ensure code consistency.    Of course, you will also need to contact an administrator to become a project member  before you can commit changes.
+This page is for those who want to contribute to Simbrain development or build custom Simbrain scripts or in general modify or add Simbrain code.  We have moved mostly towards IntelliJ and thus we have no up-to-date information on using Eclipse, Netbeans, or other IDEs, though in each case the process will be similar.   If you plan to contribute to development you will need checkstyle installed. Information on Eclipse configuration is below.
 
-## Intellij Configuration ##
+## IntelliJ Configuration ##
 
+* Get a copy of [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 * Import Project
 * Choose local copy of Simbrain directory
 * Select "Create project from existing sources"
 * Click through the defaults
-* Once the project has been created, in `File > Project Structure...`, be sure to check the appropriate java versions (currently 1.7, but 1.8 soon)
-* To run for the first time go to Run > Run... > Edit Configurations, select Application, click the plus sig, and select Splasher as the main class. 
+* Once the project has been created, in `File > Project Structure...`, be sure to check the appropriate java versions.
+* To run for the first time go to Run > Run... > Edit Configurations, select Application, click the plus sign, and select Splasher as the main class. 
 
-## Install Intellij Checkstyle
+
+***
+The information above is enough to run Simbrain from an IDE and develop scripts. If you plan to contribute to Simbrain development, keep reading...
+***
+
+## Intellij Checkstyle
 
 * Click 'Intellij IDEA' > Preferences and then select 'Plugin' on the left side bar.
 * Click on 'Browse Repositories' and type Checkstyle 
@@ -21,39 +27,23 @@ This page is for those who want to contribute to Simbrain development. Notes for
 * Enter 'Simbrain Checkstyle' as a description and click Next 
 * Also see https://github.com/jshiell/checkstyle-idea and https://www.jetbrains.com/idea/help/accessing-inspection-settings.html
 
-## Eclipse Compile Error Note ##
+## Eclipse checkstyle
 
-For some reason OSCWorld and 3dWorld are sometimes added to a new Simbrain project in an incorrect state.   To fix this go to Project > Properties > Source and remove everything but simbrain/src; also make sure that the "Excluded list" in the drop-down menu is empty.
+* From eclipse click on Help > Install New Software...
+* Click the add button and enter "http://eclipse-cs.sourceforge.net/update" in the "Location" text field.  Enter a name for the configuration such as "Checkstyle"
+* Click OK and then put a check mark next to the entry http://eclipse-cs.sourceforge.net/update in the list and click Install.
+* After Eclipse has finished checking the program for requirements and dependancies, click Next, accept the license agreement and click Finish.
+* Restart eclipse when prompted to do so by clicking Yes in the dialog box.
 
-## Checkstyle ##
+Now configure checkstyle:
 
-### Install eclipse checkstyle ###
-
-From eclipse click on Help > Install New Software...
-
-Next click on the  Add button and enter "http://eclipse-cs.sourceforge.net/update" in the "Location" text field.  Enter a name for the configuration such as "Checkstyle"
-
-Click OK and then put a check mark next to the entry http://eclipse-cs.sourceforge.net/update in the list and click Install.
-
-After Eclipse has finished checking the program for requirements and dependancies, click Next, accept the license agreement and click Finish.
-
-Finally, restart eclipse when prompted to do so by clicking Yes in the dialog box.
-
-### Configure eclipse checkstyle ###
-
-Right click on the Simbrain project in the package explorer, select Properties, and click on Checkstyle
-
-Select the `Local Check Configurations` tab, and click on New.
-
-Select `External Configuration File` from the drop down menu.
-
-Enter a name for the configuration such as "Simbrain Checkstyle"
-
-Click on Browse and locate the  Simbrain\_Root/etc/checkstyle.xml file and click OK.
-
-Click on OK and then select Main and select the configuration file that was just imported (e.g. "Simbrain Checkstyle - (Local)") 
-
-Finally click the check box labeled Checkstyle active for this project to activate checkstyle and click OK to accept the settings. Eclipse will now ask to rebuild the project, click OK and any outstanding checkstyle errors will now be displayed.
+* Right click on the Simbrain project in the package explorer, select Properties, and click on Checkstyle
+* Select the `Local Check Configurations` tab, and click on New.
+* Select `External Configuration File` from the drop down menu.
+* Enter a name for the configuration such as "Simbrain Checkstyle"
+* Click on Browse and locate the  Simbrain\_Root/etc/checkstyle.xml file and click OK.
+* Select Main and select the configuration file that was just imported (e.g. "Simbrain Checkstyle - (Local)") 
+* Click the check box labeled Checkstyle active for this project to activate checkstyle and click OK to accept the settings. Eclipse will now ask to rebuild the project, click OK and any outstanding checkstyle errors will now be displayed.
 
 ### Other Checkstyle in Eclipse Notes ###
 
@@ -71,7 +61,6 @@ Note that since our checkstyle requires spaces, this may have to be changed in o
 
 http://blog.dotkam.com/2007/03/21/changing-tabs-to-spaces-in-eclipse/
 
-Note that although we have allowMissingPropertyJavadoc	set to true (so that getters and setters don't need javadocs), that eclipse has its own warning system that must be disabled.  See "Java Compiler Javadoc Preferences"
 
 ## Log4J ##
 
