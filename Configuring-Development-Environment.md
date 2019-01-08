@@ -2,6 +2,8 @@
 
 This page is for those who want to contribute to Simbrain development or build custom Simbrain scripts or in general modify or add Simbrain code.  We have moved mostly towards IntelliJ and thus we have no up-to-date information on using Eclipse, Netbeans, or other IDEs, though in each case the process will be similar.   If you plan to contribute to development you will need checkstyle installed. 
 
+Note that these instructions assume you have installed java and git and downloaded the source code as described [[here | Running-from-source]]. 
+
 ## IntelliJ Configuration ##
 
 * Get a copy of [IntelliJ IDEA](https://www.jetbrains.com/idea/)
