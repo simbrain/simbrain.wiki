@@ -1,4 +1,4 @@
-# Welcome to the simbrain wiki!
+# Welcome to the Simbrain Wiki!
 
 ## Basic Docs
 
