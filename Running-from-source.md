@@ -1,6 +1,6 @@
 ## Summary ## 
 
-To run Simbrain from source code, you will need to install (1) the java development kit or "JDK", (2) git, and (3) ant.  You will probably also want to use some kind of IDE like Eclipse or Intellij.  Once you have these programs installed, you must download the source, compile it, and run it.  These steps are all described below.
+To run Simbrain from source code, you will need to install (1) the java development kit or "JDK", (2) git, and (3) ant or an IDE like Eclipse or Intellij.  Once you have these programs installed, you must download the source, compile it, and run it.  These steps are all described below.
 
 ## JDK ##
 
