@@ -12,9 +12,10 @@ In steps:
 
 * Go to [src/org/simbrain/custom_sims](https://github.com/simbrain/simbrain/tree/master/src/org/simbrain/custom_sims)
 * Open up the simulations folder
-* Copy and paste one of the folders (e.g. TestSim) and give whatever name you want
-* In the getName function have it return whatever name you want to appear in the Simbrain menu
-* Put your main code to execute the simulation in the run function.  Put in a `system.out.println("Hello world")` so you can later test that your code is executing.
+* Create a new folder in this package to house your simulation. Name it appropriately (e.g. RetinaSim).
+* Copy and paste another simulation file (e.g. `TestSim/TestSim.java`) and place it in your folder
+* In the `getName()` function have it return whatever name you want to appear in the Simbrain menu
+* Put your main code to execute the simulation in the run function.  Put in a `System.out.println("Hello world")` so you can later test that your code is executing.
 * In  [RegisteredSimulation](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/custom_sims/RegisteredSimulation.java) insert a line that adds your simulation.  Just follow the structure of other simulations listed there.
 * Run Simbrain and confirm that your simulation appears under the simulation menu.  Run it, and confirm that "Hello world" is printed to the console.
 
