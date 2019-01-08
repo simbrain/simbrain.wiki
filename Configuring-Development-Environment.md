@@ -8,11 +8,11 @@ Note that these instructions assume you have installed java and git and download
 
 * Get a copy of [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 * Import Project
-* Choose local copy of Simbrain directory
+* Select Simbrain directory (cloned from github as described [[here | Running-from-source]]).
 * Select "Create project from existing sources"
-* Click through the defaults
-* Once the project has been created, in `File > Project Structure...`, be sure to check the appropriate java versions.
-* To run for the first time go to Run > Run... > Edit Configurations, select Application, click the plus sign, and select Splasher as the main class. 
+* Click through the defaults.  For SDK choose 1.8 or higher (for Simbrain 3.0X).
+* To run for the first time go to Run > Run... > Edit Configurations, + button, select Application, and enter "Splasher" as the main class and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
+* If necessary select "simbrain" in "classpath of module".
 
 
 ***
@@ -29,6 +29,7 @@ The information above is enough to run Simbrain from an IDE and develop scripts.
 * Enter 'Simbrain Checkstyle' as a description and click Next 
 * Also see https://github.com/jshiell/checkstyle-idea and https://www.jetbrains.com/idea/help/accessing-inspection-settings.html
 
+You should now be able to run Simbrain using the "Play" button.
 ## Eclipse checkstyle
 
 * From eclipse click on Help > Install New Software...
