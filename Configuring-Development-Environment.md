@@ -1,6 +1,6 @@
 # Introduction #
 
-This page is for those who want to contribute to Simbrain development or build custom Simbrain scripts or in general modify or add Simbrain code.  We have moved mostly towards IntelliJ and thus we have no up-to-date information on using Eclipse, Netbeans, or other IDEs, though in each case the process will be similar.   If you plan to contribute to development you will need checkstyle installed. Information on Eclipse configuration is below.
+This page is for those who want to contribute to Simbrain development or build custom Simbrain scripts or in general modify or add Simbrain code.  We have moved mostly towards IntelliJ and thus we have no up-to-date information on using Eclipse, Netbeans, or other IDEs, though in each case the process will be similar.   If you plan to contribute to development you will need checkstyle installed. 
 
 ## IntelliJ Configuration ##
 
