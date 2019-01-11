@@ -1,6 +1,6 @@
 ## Summary ## 
 
-To run Simbrain from source code, you will need to install (1) the java development kit or "JDK", (2) git, and (3) ant or an IDE like Eclipse or Intellij.  Once you have these programs installed, you must download the source, compile it, and run it.  These steps are all described below.
+To run Simbrain from source code, you will need to install (1) the java development kit or "JDK", (2) git, and (3) an IDE like Eclipse or Intellij, or a command line tool like ant or gradle.  Once you have these programs installed, you must download the source, compile it, and run it.  These steps are all described below.
 
 ## JDK ##
 
@@ -10,25 +10,20 @@ Download and install the latest JDK for your computer following instructions [he
 
 Information on installing git is here: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 
-## Ant ##
+## IDE ##
 
-[Ant](https://ant.apache.org/) is a tool for building java programs.  It is being phased out and replaced by [gradle](https://gradle.org/) for Simbrain 3.1 and later, but remains in use for 3.0X releases. Note that if you install an IDE you might not need to use Ant at all.
-
-Ant is included by default on some systems. If not, you can download ant [here](http://ant.apache.org/bindownload.cgi) and follow [these directions](http://ant.apache.org/manual/install.html)
-
-On Mac, you can install ant using brew. You can install brew using [these directions](http://brew.sh/) and then at the terminal enter:
-
-```
-brew install ant
-```
+See [[setting up your IDE |Configuring-Development-Environment]].
 
 ## Verify  ##
 
-You can verify you have these tools at the command line by entering
+You can verify you have the command-line tools discussed here by entering them at that command line, e.g:
 
 ```
 javac
-ant
+```
+or
+
+```
 git
 ```
 
@@ -42,14 +37,32 @@ Create a directory for Simbrain, open up a terminal or command window, go to tha
 git clone https://github.com/simbrain/simbrain.git
 ```
 
-## Run From Command Line ## 
+## Run From Command Line  ## 
 
 To run Simbrain go to the directory where you installed it, and enter
 
 ```
 ant run
 ```
+or if you are using gradle
+
+```
+gradle run
+```
+
+Of course you can also just run using your IDE.
 
 ## Run From IDE ##
 
 See [[setting up your IDE |Configuring-Development-Environment]].
+
+## Ant ##
+
+[Ant](https://ant.apache.org/) is a tool for building java programs.  It is being phased out and replaced by [gradle](https://gradle.org/) for Simbrain 3.1 and later, but remains in use for 3.0X releases as a quick way to run from the command line (see above). If install an IDE you do not need to use Ant.
+
+Ant is included by default on some systems. If not, you can download ant [here](http://ant.apache.org/bindownload.cgi) and follow [these directions](http://ant.apache.org/manual/install.html)
+On Mac, you can install ant using brew. You can install brew using [these directions](http://brew.sh/) and then at the terminal enter:
+
+```
+brew install ant
+```
