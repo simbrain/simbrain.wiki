@@ -14,7 +14,8 @@ Assuming you have installed [IntelliJ IDEA](https://www.jetbrains.com/idea/), he
 * Select Simbrain directory (cloned from github as described [[here | Running-from-source]]).
 * Select `Create project from existing sources` 
   * For Simbrain 3.1 use `Import from existing model` and select gradle.
-* Click through the defaults.  For SDK choose 1.8 or higher (for Simbrain 3.0X).
+* Click through the defaults.  For SDK choose 1.8 or higher
+  * For Simbrain 3.1 use 1.9 or higher
 * To run for the first time go to `Run > Run... > Edit Configurations, + button, select Application`, and enter `Splasher` as the main class and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
 * If necessary select "simbrain" in `classpath of module`.
 
