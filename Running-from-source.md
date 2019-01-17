@@ -12,7 +12,7 @@ Information on installing git is here: https://git-scm.com/book/en/v2/Getting-St
 
 ## IDE ##
 
-See [[setting up your IDE |Configuring-Development-Environment]].
+See [[setting up your IDE |Configuring-Your-Development-Environment]].
 
 ## Verify  ##
 
@@ -54,7 +54,7 @@ Of course you can also just run using your IDE.
 
 ## Run From IDE ##
 
-See [[setting up your IDE |Configuring-Development-Environment]].
+See [[setting up your IDE |Configuring-Your-Development-Environment]].
 
 ## Ant ##
 
