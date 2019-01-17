@@ -31,11 +31,12 @@ If something besides an error comes back, you have installed them successfully.
 
 ## Getting the Code ##
 
-Create a directory for Simbrain, open up a terminal or command window, go to that directly, and run:
+Create a directory for Simbrain, open up a terminal or command window, go to that directory, and run:
 
 ```
 git clone https://github.com/simbrain/simbrain.git
 ```
+(We may move towards a fork / pull request model, which will lead to slight changes in these instructions)
 
 ## Run From Command Line  ## 
 
