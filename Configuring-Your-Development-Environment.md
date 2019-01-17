@@ -10,8 +10,8 @@ Assuming you have installed [IntelliJ IDEA](https://www.jetbrains.com/idea/), he
 
 (If you are using Simbrain 4, be sure to switch to the Simbrain 4 branch (`git checkout Simbrain_4`) *before* you follow these steps.)
 
-* Import Project
-* Select Simbrain directory (cloned from github as described [[here | Running-from-source]]).
+* Select `Import Project`
+* Select Simbrain directory (forked and cloned from github as described [[here | Running-from-source]]).
 * Select `Create project from existing sources` 
   * For Simbrain 4 use `Import from existing model` and select gradle.
 * Click through the defaults.  For SDK choose 1.8 or higher
