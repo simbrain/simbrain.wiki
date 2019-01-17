@@ -58,7 +58,7 @@ See [[setting up your IDE |Configuring-Development-Environment]].
 
 ## Ant ##
 
-[Ant](https://ant.apache.org/) is a tool for building java programs.  It is being phased out and replaced by [gradle](https://gradle.org/) for Simbrain 3.1 and later, but remains in use for 3.0X releases as a quick way to run from the command line (see above). If install an IDE you do not need to use Ant.
+[Ant](https://ant.apache.org/) is a tool for building java programs.  It is being phased out and replaced by [gradle](https://gradle.org/) for Simbrain 4 and later, but remains in use for 3.X releases as a quick way to run from the command line (see above). If install an IDE you do not need to use Ant.
 
 Ant is included by default on some systems. If not, you can download ant [here](http://ant.apache.org/bindownload.cgi) and follow [these directions](http://ant.apache.org/manual/install.html)
 On Mac, you can install ant using brew. You can install brew using [these directions](http://brew.sh/) and then at the terminal enter:
