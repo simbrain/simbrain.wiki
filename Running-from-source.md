@@ -1,14 +1,16 @@
 ## Summary ## 
 
-To run Simbrain from source code, you will need to install (1) the java development kit or "JDK", (2) git, and (3) an IDE like Eclipse or Intellij, or a command line tool like ant or gradle.  Once you have these programs installed, you must download the source, compile it, and run it.  These steps are all described below.
+To run Simbrain from source code, you will need to install (1) the java development kit or "JDK", (2) git and related tools, and (3) an IDE like Eclipse or Intellij, or a command line tool like ant or gradle.  Once you have these programs installed, you must download the source, compile it, and run it.  These steps are all described below.
 
 ## JDK ##
 
 Download and install the latest JDK for your computer following instructions [here](http://java.sun.com/javase/downloads/index.jsp)
 
-## Git ##
+## Git and Github ##
 
-Information on installing git is here: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+For most simple tasks you just use github desktop: https://desktop.github.com/
+
+You can also use git (the tool github is based on) directly from the command line. Information on installing git is here: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 
 ## IDE ##
 
