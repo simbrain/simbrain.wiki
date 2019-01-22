@@ -8,7 +8,7 @@ For information on installing Simbrain, see [[these installation notes | install
 
 ## Running from source
 
-Information on [[running from source | Running-from-source]].
+Information on [[how to obtain and run the Simbrain source code | Running-from-source]].
 
 Some notes on [[setting up your IDE |Configuring-Your-Development-Environment]].
 
