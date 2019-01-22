@@ -34,13 +34,11 @@ or
 gradle run
 ```
 
-
 ## Getting the Code ##
 
-Create a directory for Simbrain, open up a terminal or command window, go to that directory, and run:
-
-```
-git clone https://github.com/simbrain/simbrain.git
-```
-(We may move towards a fork / pull request model, which will lead to slight changes in these instructions)
-
+* First, make this make sure you have an account on http://github.com
+* Go to the main Simbrain page. https://github.com/simbrain/simbrain. 
+* Click the `fork` button on the top right. This creates a copy of the Simbrain repository in your personal account
+* Go to your newly forked personal copy of Simbrain at `https://github.com/YOUR_NAME/simbrain`, where YOUR_NAME is your github account name
+* Click on the `Clone or download` button and select `Open in Desktop`.  This should make a copy of Simbrain.
+* If you hover over the `Current Repository` tab in Github Desktop it will show you where Simbrain was stored on your machine. Keep note of this path; you will need it when you configure your IDE.
