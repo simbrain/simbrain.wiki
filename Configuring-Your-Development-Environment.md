@@ -8,23 +8,29 @@ Information on checkstyle (which we use to ensure proper code formatting) and lo
 
 ## IntelliJ Configuration ##
 
-Assuming you have installed [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) (the community edition is free), here are the steps to create your Simbrain project. 
+First, install [IntelliJ IDEA](https://www.jetbrains.com/idea/download/). The community edition is free.
 
-(If you are using Simbrain 4, be sure to switch to the Simbrain 4 branch (`git checkout Simbrain_4`) *before* you follow these steps.)
+Configuration is slightly different for Simbrain 3.x and 4.x.   Also note: you should not switch between Simbrain 3 and 4 in one project (too many headaches). If you plan to use both, make a separate Intellij project for each one.  
+
+### Configuration for Simbrain 3
 
 * Select `Import Project`
 * Select Simbrain directory (forked and cloned from github as described [[here | Running-from-source]]).
 * Select `Create project from existing sources` 
-  * For Simbrain 4 use `Import from existing model` and select gradle.
 * Click through the defaults.  For SDK choose 1.8 or higher
-  * For Simbrain 4 use 1.9 or higher
 * To run for the first time go to `Run > Run... > Edit Configurations, + button, select Application`, and enter `Splasher` as the main class and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
+
+### Configuration for Simbrain 4
+
+* Before you start, select Simbrain 4 in the `Current Branch` tab of GithubDesktop.
+* Select `Import Project`
+* Select Simbrain directory (forked and cloned from github as described [[here | Running-from-source]]).
+* Select `Import from existing model` and click `gradle`.
+* Click through the defaults.  For SDK choose 1.9 or higher
+* To run for the first time go to `Run > Run... > Edit Configurations, + button, select Application`, and enter `Splasher` as the main class and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
+* You can also open the `gradle` tab on the right and select `application` from the dropdown menu and click on the `run` task
 * If necessary select "simbrain" in `classpath of module`.
 
-
-***
-The information above is enough to run Simbrain from an IDE and develop scripts. If you plan to contribute to Simbrain development, keep reading...
-***
 
 ## Intellij Checkstyle
 
