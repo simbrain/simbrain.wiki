@@ -15,7 +15,7 @@ Configuration is slightly different for Simbrain 3.x and 4.x.   Also note: you s
 ### Configuration for Simbrain 3
 
 * Select `Import Project`
-* Select Simbrain directory (forked and cloned from github as described [[here | Running-from-source]]).
+* Select the Simbrain directory on your machine.
 * Select `Create project from existing sources` 
 * Click through the defaults.  For SDK choose 1.8 or higher
 * To run for the first time go to `Run > Run... > Edit Configurations, + button, select Application`, and enter `Splasher` as the main class and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
@@ -24,7 +24,7 @@ Configuration is slightly different for Simbrain 3.x and 4.x.   Also note: you s
 
 * Before you start, select Simbrain 4 in the `Current Branch` tab of GithubDesktop.
 * Select `Import Project`
-* Select Simbrain directory (forked and cloned from github as described [[here | Running-from-source]]).
+* Select the Simbrain directory on your machine.
 * Select `Import from existing model` and click `gradle`.
 * Click through the defaults.  For SDK choose 1.9 or higher
 * To run for the first time go to `Run > Run... > Edit Configurations, + button, select Application`, and enter `Splasher` as the main class and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
