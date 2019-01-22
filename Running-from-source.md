@@ -14,21 +14,6 @@ Information on installing git is here: https://git-scm.com/book/en/v2/Getting-St
 
 See [[setting up your IDE |Configuring-Your-Development-Environment]].
 
-## Verify  ##
-
-You can verify you have the command-line tools discussed here by entering them at that command line, e.g:
-
-```
-javac
-```
-or
-
-```
-git
-```
-
-If something besides an error comes back, you have installed them successfully. 
-
 ## Getting the Code ##
 
 Create a directory for Simbrain, open up a terminal or command window, go to that directory, and run:
@@ -53,13 +38,9 @@ gradle run
 
 Of course you can also just run using your IDE.
 
-## Run From IDE ##
-
-See [[setting up your IDE |Configuring-Your-Development-Environment]].
-
 ## Ant ##
 
-[Ant](https://ant.apache.org/) is a tool for building java programs.  It is being phased out and replaced by [gradle](https://gradle.org/) for Simbrain 4 and later, but remains in use for 3.X releases as a quick way to run from the command line (see above). If install an IDE you do not need to use Ant.
+[Ant](https://ant.apache.org/) is a tool for building java programs. It is being phased out and replaced by [gradle](https://gradle.org/) for Simbrain 4 and later, but remains in use for 3.X releases as a quick way to run from the command line (see above). If install an IDE you do not need to use Ant.
 
 Ant is included by default on some systems. If not, you can download ant [here](http://ant.apache.org/bindownload.cgi) and follow [these directions](http://ant.apache.org/manual/install.html)
 On Mac, you can install ant using brew. You can install brew using [these directions](http://brew.sh/) and then at the terminal enter:
@@ -67,3 +48,18 @@ On Mac, you can install ant using brew. You can install brew using [these direct
 ```
 brew install ant
 ```
+
+## Troubleshooting  ##
+
+A first step in troubleshooting is verifying that you have the command-line tools discussed here by entering them at that command line, e.g:
+
+```
+javac
+```
+or
+
+```
+git
+```
+
+If something besides an error comes back, you have installed them successfully.  
