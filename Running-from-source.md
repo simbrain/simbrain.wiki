@@ -18,8 +18,11 @@ You can also use git (the tool github is based on) directly from the command lin
 * Go to the main Simbrain page. https://github.com/simbrain/simbrain. 
 * Click the `fork` button on the top right. This creates a copy of the Simbrain repository in your personal account
 * Go to your newly forked personal copy of Simbrain at `https://github.com/YOUR_NAME/simbrain`, where YOUR_NAME is your github account name
-* Click on the `Clone or download` button and select `Open in Desktop`.  This should make a copy of Simbrain.
-* If you hover over the `Current Repository` tab in Github Desktop it will show you where Simbrain was stored on your machine. Keep note of this path; you will need it when you configure your IDE.
+* Click on the `Clone or download` button and copy the URL that is shown, or click on the "copy" icon on the right of URL.
+* Open up a terminal window, navigate to where you would like to put the Simbrain code, and enter
+```
+git clone https://github.com/jyoshimi/simbrain.git
+```
 
 ## Build Tool ## 
 
