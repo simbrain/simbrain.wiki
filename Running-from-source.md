@@ -21,8 +21,9 @@ You can also use git (the tool github is based on) directly from the command lin
 * Click on the `Clone or download` button and copy the URL that is shown, or click on the "copy" icon on the right of URL.
 * Open up a terminal window, navigate to where you would like to put the Simbrain code, and enter
 ```
-git clone https://github.com/jyoshimi/simbrain.git
+git clone <pasted url>
 ```
+That is, enter `git clone` and then paste the url in.
 
 ## Build Tool ## 
 
