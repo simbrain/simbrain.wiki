@@ -26,7 +26,7 @@ Configuration is slightly different for Simbrain 3.x and 4.x.   Also note: you s
 * Select `Import Project`
 * Select the Simbrain directory on your machine.
 * Select `Import from existing model` and click `gradle`.
-* Click through the defaults.  For SDK choose 1.9 or higher
+* Click through the defaults.  For SDK choose 1.12 or higher
 * To run for the first time go to `Run > Run... > Edit Configurations, + button, select Application`, and enter `Splasher` as the main class and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
 * You can also open the `gradle` tab on the right and select `application` from the dropdown menu and click on the `run` task
 * If necessary select "simbrain" in `classpath of module`.
