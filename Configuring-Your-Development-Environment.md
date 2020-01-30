@@ -25,14 +25,17 @@ Before you start, be aware of where you cloned your Simbrain repository.
 ### Configuration for Simbrain 4
 
 * Before you start, be sure you have selected the `Simbrain4` branch 
-* Select `Import Project`
-* Select the Simbrain directory on your machine.
-* Select `Import from existing model` and click `gradle`.
-* Click through the defaults.  For SDK choose 1.12 or higher
-* As a first test, try to open the `gradle` tab on the right and select `application` from the dropdown menu and click on the `run` task
-* You can also create an intellij run task.  To do this go to `Run > Run... > Edit Configurations, + button, select Application`, and enter `Splasher` as the main class and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
-* Where it asks for "Use classpath of module" select `simbrain.main`
-
+* In Intellij, select `Import Project` 
+* Select the Simbrain directory
+* Select `Import from external model` and click `gradle`.
+* Click through the defaults. 
+* To run Simbrain, there are two options
+1. Click on the `gradle` (elephant) icon on the right, and select `simbrain > tasks > application > run`
+1. Create an Intellij run task.  To do this 
+    - Go to the `Run` menu and select `Edit Configurations...`
+    - Click `+` and select `Application` 
+    - In `Use classpath of module` select `simbrain.main`
+    - In `Main class` start to type `Splasher` and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
 
 ## Intellij Checkstyle
 
