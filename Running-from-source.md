@@ -19,9 +19,9 @@ You can also use git (the tool github is based on) directly from the command lin
 * Click the `fork` button on the top right. This creates a copy of the Simbrain repository in your personal account
 * Go to your newly forked personal copy of Simbrain at `https://github.com/YOUR_NAME/simbrain`, where YOUR_NAME is your github account name
 * Click on the `Clone or download` button and copy the URL that is shown, or click on the "copy" icon on the right of URL.
-* Open up a command line window, navigate to where you would like to put the Simbrain code, and clone the repository using this line:
+* Open up a command line window, navigate to where you would like to put the Simbrain code, and clone the repository using `git clone` and the URL, which you should be able to paste in, i.e:
 ```
-git clone PASTE-URL
+git clone PASTED-URL
 ```	
 
 
