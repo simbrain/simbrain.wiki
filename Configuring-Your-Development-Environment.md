@@ -12,6 +12,8 @@ First, install [IntelliJ IDEA](https://www.jetbrains.com/idea/download/). The co
 
 Configuration is slightly different for Simbrain 3.x and 4.x.   Also note: you should not switch between Simbrain 3 and 4 in one project (too many headaches). If you plan to use both, make a separate Intellij project for each one.  
 
+Before you start, be aware of where you cloned your Simbrain repository.  
+
 ### Configuration for Simbrain 3
 
 * Select `Import Project`
@@ -22,7 +24,7 @@ Configuration is slightly different for Simbrain 3.x and 4.x.   Also note: you s
 
 ### Configuration for Simbrain 4
 
-* Before you start, select Simbrain 4 in the `Current Branch` tab of GithubDesktop.
+* Before you start, be sure you have selected the `Simbrain4` branch 
 * Select `Import Project`
 * Select the Simbrain directory on your machine.
 * Select `Import from existing model` and click `gradle`.
