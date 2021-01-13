@@ -58,9 +58,9 @@ Before you start, be aware of where you cloned your Simbrain repository.
     - In `Use classpath of module` select `simbrain.main`
     - In `Main class` start to type `Splasher` and it should find org.simbrain.workspace.gui.Splasher.  Select that.  
 
-## Build Tools ## 
+## Running from command line ## 
 
-Build tools are used to run Simbrain from source, and are also used by the IDE. For Simbrain 3.x the build tool we use is ant. For Simbrain 4.x it is gradle.  
+For Simbrain 3.x the build tool we use is ant. For Simbrain 4.x it is gradle.  
 
 Information on installing ant is [here](https://ant.apache.org/)
 
