@@ -1,6 +1,8 @@
 ## Summary ## 
 
-To run Simbrain from source code, you will need to install (1) the java development kit or "JDK", (2) git and related tools, and (3) an IDE, preferably intellij.  Once you have these programs installed, you can create a new project in intellij.
+This page is for those who want to contribute to Simbrain development or build custom Simbrain scripts or in general modify or add Simbrain code.  We have moved mostly towards IntelliJ and thus we have no up-to-date information on using Eclipse, Netbeans, or other IDEs, though in each case the process will be similar.  
+
+To run Simbrain from source code, you will need to install (1) the java development kit or "JDK", (2) git and related tools, and (3) an IDE, preferably IntelliJ. Once you have these programs installed, you can create a new project in IntelliJ.
 
 ## JDK ##
 
@@ -24,14 +26,6 @@ For most simple tasks you can just use github desktop: https://desktop.github.co
    -  Go to your newly forked personal copy of Simbrain at `https://github.com/YOUR_NAME/simbrain`, where YOUR_NAME is your github account name
    -  Click on the `Clone or download` button and copy the URL that is shown, or click on the "copy" icon on the right of URL.
    -  Open up a command line window, navigate to where you would like to put the Simbrain code, and clone the repository using `git clone` and the URL, which you should be able to paste in, i.e: `git clone PASTED-URL`
-
-# Introduction #
-
-This page is for those who want to contribute to Simbrain development or build custom Simbrain scripts or in general modify or add Simbrain code.  We have moved mostly towards IntelliJ and thus we have no up-to-date information on using Eclipse, Netbeans, or other IDEs, though in each case the process will be similar.  
-
-Note that these instructions assume you have installed java, a build tool, and githubdesktop (or git), and downloaded the source code as described [[here | Running-from-source]]. 
-
-Information on checkstyle (which we use to ensure proper code formatting) and log4j (for custom logging) is at the bottom of the page. This is only pertinent if you plan to contribute to Simbrain development.
 
 ## IntelliJ Configuration ##
 
