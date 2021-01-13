@@ -10,8 +10,6 @@ For information on installing Simbrain, see [[these installation notes | install
 
 Information on [[how to obtain and run the Simbrain source code | Running-from-source]].
 
-Information on [[configuring your development environment |Configuring-Your-Development-Environment]].
-
 ## Custom simulations
 
 Creating a [[custom simulation | Creating a Custom Simulation]]
