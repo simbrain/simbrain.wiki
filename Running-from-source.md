@@ -8,24 +8,24 @@ To run Simbrain from source code, you will need to install (1) the java developm
 
 Download and install the latest JDK for your computer following instructions [here](http://java.sun.com/javase/downloads/index.jsp)
 
-## Git and Github ##
-
-For most simple tasks you can just use github desktop: https://desktop.github.com/
 
 ## Getting the Code ##
 
+The simbrain code is hosted at github. To get the code:
+
 * First, make this make sure you have an account on http://github.com
 * Go to the main Simbrain page. https://github.com/simbrain/simbrain. 
-* From there are two choices.  
-1. If you just want to play with the code and don't plan on submitting pull requests, simply clone the main repository.  To do this, you can use GithubDesktop, or open your command line terminal and enter
-   ```
-   git clone https://github.com/simbrain/simbrain.git
-   ```
-1. If you plan to make changes and submit pull requests, create a fork and clone that.
-   -  Click the `fork` button on the top right. This creates a copy of the Simbrain repository in your personal account
-   -  Go to your newly forked personal copy of Simbrain at `https://github.com/YOUR_NAME/simbrain`, where YOUR_NAME is your github account name
-   -  Click on the `Clone or download` button and copy the URL that is shown, or click on the "copy" icon on the right of URL.
-   -  Open up a command line window, navigate to where you would like to put the Simbrain code, and clone the repository using `git clone` and the URL, which you should be able to paste in, i.e: `git clone PASTED-URL`
+
+From here there are two choices.
+
+(1) If you just want to play with the code and don't plan on submitting pull requests, simply clone the main repository. To do this, you can use GithubDesktop, or open your command line terminal and enter
+```
+git clone https://github.com/simbrain/simbrain.git
+```
+(2) If you plan to make changes and submit [pull requests](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-pull-requests), you must fork the repository and then clone that fork. 
+-  Click the `fork` button on the top right of this page. This creates a copy of the Simbrain repository in your personal account
+-  Go to your newly forked personal copy of Simbrain at `https://github.com/YOUR_ACCOUNT/simbrain`
+-  [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repository using GithubDesktop, IntelliJ, or the command line
 
 ## IntelliJ Configuration ##
 
