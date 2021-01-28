@@ -29,6 +29,8 @@ git clone https://github.com/simbrain/simbrain.git
 
 ## IntelliJ Configuration ##
 
+(Note that configuration details for IDE's change frequently. This may already be outdated but it gives a sense of the steps that must be completed.)
+
 First, install [IntelliJ IDEA](https://www.jetbrains.com/idea/download/). The community edition is free.
 
 Configuration is slightly different for Simbrain 3.x and 4.x.   Also note: you should not switch between Simbrain 3 and 4 in one project (too many headaches). If you plan to use both, make a separate Intellij project for each one.  
