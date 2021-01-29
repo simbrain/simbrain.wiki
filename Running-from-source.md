@@ -47,11 +47,10 @@ Before you start, be aware of where you cloned your Simbrain repository.
 
 ### Configuration for Simbrain 4
 
-* Before you start, be sure you have selected the `Simbrain4` branch 
-* In Intellij, select `Import Project` 
+* Before you start, _be sure_ you have selected the `Simbrain4` branch 
+* In Intellij, select `Open or Import Project`  or just `Import Project`
 * Select the Simbrain directory
-* Select `Import from external model` and click `gradle`.
-* Click through the defaults. 
+* It should take a few minutes for the project to import
 * To run Simbrain, there are two options
 1. Click on the `gradle` (elephant) icon on the right, and select `simbrain > tasks > application > run`
 1. Create an Intellij run task.  To do this 
