@@ -6,7 +6,7 @@ To run Simbrain from source code, you will need to install (1) the java developm
 
 ## JDK ##
 
-Download and install the latest JDK for your computer following instructions [here](http://java.sun.com/javase/downloads/index.jsp)
+Download and install the JDK for your computer [here](https://aws.amazon.com/corretto/). We currently recommend using java 11, and not java 16.
 
 
 ## Getting the Code ##
@@ -33,7 +33,7 @@ git clone https://github.com/simbrain/simbrain.git
 
 First, install [IntelliJ IDEA](https://www.jetbrains.com/idea/download/). The community edition is free.
 
-Configuration is slightly different for Simbrain 3.x and 4.x.   Also note: you should not switch between Simbrain 3 and 4 in one project (too many headaches). If you plan to use both, make a separate Intellij project for each one.  
+Configuration is slightly different for Simbrain 3.x and 4.x. Also note: you should not switch between the Simbrain 3 and 4 branches in one project. If you plan to use both, make a separate Intellij project for each.  
 
 Before you start, be aware of where you cloned your Simbrain repository.  
 
