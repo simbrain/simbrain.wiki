@@ -8,6 +8,18 @@ To run Simbrain from source code, you will need to install (1) the java developm
 
 Download and install the JDK for your computer [here](https://aws.amazon.com/corretto/). We currently recommend using java 11, and not java 16.
 
+## Fast Process for Simbrain 4 and IntelliJ ##
+
+1. Run IntelliJ and from the welcome screen, click `Get from VCS`
+
+2. Click GitHub on the left panel, and then search for `simbrain/simbrain` and click `clone`
+
+3. A project will be created. It will take some time to download a bunch of things. 
+
+4. Eventually you will see a gradle window on the right that with a `run` task in it (see below). If Simbrain then runs, you are good to go!
+
+![run task in intellij](https://simbrain.net/images/run_task.png)
+
 
 ## Getting the Code ##
 
