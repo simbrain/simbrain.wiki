@@ -37,7 +37,7 @@ git clone https://github.com/simbrain/simbrain.git
 (2) If you plan to make changes and submit [pull requests](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-pull-requests), you must fork the repository and then clone that fork. 
 -  Click the `fork` button on the top right of this page. This creates a copy of the Simbrain repository in your personal account
 -  Go to your newly forked personal copy of Simbrain at `https://github.com/YOUR_ACCOUNT/simbrain`
--  [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repository using GithubDesktop, IntelliJ, or the command line
+-  [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repository using GithubDesktop, the command line, or the "fast process" described above.
 
 ## IntelliJ Configuration ##
 
