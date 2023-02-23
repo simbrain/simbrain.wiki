@@ -6,7 +6,7 @@ To run Simbrain from source code, you will need to install (1) the java developm
 
 ## JDK ##
 
-Download and install the JDK for your computer [here](https://aws.amazon.com/corretto/). We currently recommend using java 11, and not java 16.
+Download and install the JDK for your computer [here](https://aws.amazon.com/corretto/). We currently recommend using java 17.
 
 ## Fast Process for Simbrain 4 and IntelliJ ##
 
