@@ -16,13 +16,13 @@ Here is the basic process to get it straight from the repository:
 
 ![run task in intellij](https://simbrain.net/images/run_task.png)
 
-Gotchas 
+Gotchas:
 
 - You should use java 17
 - Set java 17 in Project Structure 
    1. File > Project Settings
    2. Click Project on the left panel
-   3. Change SDK to 'corretto-17 (Amazon Corretto version 17.0.6)' ([Click here to download Amazon Corretto 17](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc))
+   3. Change SDK to corretto-17 ([Click here to download Amazon Corretto 17](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc))
 
 ## If you plan to submit pull requests 
 
