@@ -24,7 +24,7 @@ Gotchas:
 - Set java 17 in Project Structure 
    1. File > Project Structure
    2. Click Project (under Project Settings) on the left panel
-   3. Change SDK to corretto-17
+   3. Change SDK to 'corretto-17'
 
 ## If you plan to submit pull requests 
 
