@@ -28,9 +28,12 @@ Gotchas
  First, make this make sure you have an account on http://github.com
 
 If you plan to make changes and submit [pull requests](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-pull-requests), you must fork the repository and then clone that fork. 
--  Click the `fork` button on the top right of this page. This creates a copy of the Simbrain repository in your personal account
--  Go to your newly forked personal copy of Simbrain at `https://github.com/YOUR_ACCOUNT/simbrain`
--  [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repository using GithubDesktop, the command line, or the "fast process" described above (i.e., search for `YOUR_ACCOUNT/simbrain` and click `clone`.
+1. Click the `fork` button on the top right of this page. This creates a copy of the Simbrain repository in your personal account
+2. Go to your newly forked personal copy of Simbrain at `https://github.com/YOUR_ACCOUNT/simbrain`
+3. [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repository using
+- GithubDesktop,
+- the command line, or
+- the "fast process" described above (i.e., search for `YOUR_ACCOUNT/simbrain` and click `clone`.
 
 The process for making actual pull requests is [here](https://github.com/simbrain/simbrain/wiki/Submitting-a-Pull-Request)
 
