@@ -33,7 +33,7 @@ If you plan to make changes and submit [pull requests](https://docs.github.com/e
 3. [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repository using
    - GithubDesktop,
    - the command line, or
-   - the "fast process" described above (i.e., search for `YOUR_ACCOUNT/simbrain` and click `clone`.
+   - the "fast process" described above (i.e., in Intellij, click GitHub on the left panel and then search for `YOUR_ACCOUNT/simbrain` and click `clone`.
 
 The process for making actual pull requests is [here](https://github.com/simbrain/simbrain/wiki/Submitting-a-Pull-Request)
 
