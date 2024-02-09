@@ -14,7 +14,7 @@ To run Simbrain from source code, you will need to install (1) the java developm
 
 4. A project will be created. It will take some time to download a bunch of things. 
 
-5. Eventually you will see a gradle window on the right that with a `run` task in it (see below). If Simbrain then runs, you are good to go!
+5. Eventually you will see a gradle window on the right that with a `run` task in it (see below). If you can't find it, check the right side of the screen for an elephant icon. Or, If Simbrain then runs, you are good to go!
 
 ![run task in intellij](https://simbrain.net/images/run_task.png)
 
