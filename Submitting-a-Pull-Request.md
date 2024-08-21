@@ -1,5 +1,5 @@
 1. Create a fork of the Simbrain repository, and clone it to your local machine as described [here](https://github.com/simbrain/simbrain/wiki/Running-from-source).
-    - Henceforth you will have to regularly sync your fork with the Simbrain repo (using `sync fork` on the Github page, or in Intellij `git > github > sync fork`) to get new changes. Definitely do this _before_ submitting a pull request!
+    - Henceforth you will have to regularly sync your fork with the Simbrain repo (using `sync fork` on the Github page for the fork) to get new changes. Definitely do this _before_ submitting a pull request!
 
 1. Make your desired code edits.
 1. Commit and push your changes to your fork.
