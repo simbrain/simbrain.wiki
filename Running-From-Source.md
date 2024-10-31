@@ -2,7 +2,7 @@
 
 This page is for those who want to contribute to Simbrain development or build custom Simbrain scripts or in general modify or add Simbrain code.  We use [IntelliJ IDEA](https://www.jetbrains.com/idea/download/). The community edition is free.
 
-To run Simbrain from source code, you will need to install (1) the java development kit or "JDK" (we recommend using [Amazon Corretto 17](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc)), (2) git and related tools, and (3) an IDE, preferably IntelliJ. Once you have these programs installed, you can create a new project in IntelliJ.
+To run Simbrain from source code, you will need to install (1) the java development kit or "JDK" (JDK 17 or later, for example [Amazon Corretto 17](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc)), (2) git and related tools, and (3) an IDE, preferably IntelliJ. Once you have these programs installed, you can create a new project in IntelliJ.
 
 ## Basic process 
 
