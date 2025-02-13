@@ -3,15 +3,15 @@
 ## 1. Prerequisites
 
 ### Java Development Kit (JDK)
-Ensure you have a compatible JDK (version 11 or higher) installed and configured on your system. You can download it from the official [[Oracle website](https://www.oracle.com/java/)](https://www.oracle.com/java/) or an alternative like OpenJDK.
+Ensure you have a compatible JDK (version 11 or higher) installed and configured on your system. You can download it from the official [Oracle website](https://www.oracle.com/java/) or use an alternative like OpenJDK.
 
 ### VS Code
-Download and install [[Visual Studio Code](https://code.visualstudio.com/)](https://code.visualstudio.com/).
+Download and install [Visual Studio Code](https://code.visualstudio.com/).
 
 ### Gradle
 
 #### Install Gradle using SDKMAN! (Recommended)
-1. Install SDKMAN! by following the instructions on their [[website](https://sdkman.io/)](https://sdkman.io/).
+1. Install SDKMAN! by following the instructions on their [website](https://sdkman.io/).
 2. Once SDKMAN! is installed, open your terminal and run:
 
    ```sh
@@ -31,7 +31,7 @@ You should see the Gradle version displayed if it's installed correctly.
 ## 2. Fork and Clone the Repository
 
 ### Fork the Simbrain Repository
-- Go to the [[Simbrain repository](https://github.com/simbrain/simbrain)](https://github.com/simbrain/simbrain) on GitHub.
+- Go to the [Simbrain repository](https://github.com/simbrain/simbrain) on GitHub.
 - Click the **"Fork"** button to create your own copy of the repository on your GitHub account.
 
 ### Clone the Repository
