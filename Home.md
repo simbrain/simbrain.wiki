@@ -1,6 +1,6 @@
 # Welcome to the Simbrain Wiki!
 
-This wiki mostly contains notes for those helping with simbrain development. More general information is at [www.simbrain.net](www.simbrain.net)
+This wiki mostly contains notes for those helping with simbrain development. More general information is at [simbrain.net](simbrain.net)
 
 ## Running from source
 
