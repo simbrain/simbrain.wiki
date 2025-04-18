@@ -1,10 +1,6 @@
 # Welcome to the Simbrain Wiki!
 
-## Basic Docs
-
-The current Simbrain 3.0 documentation is [here](http://simbrain.net/Documentation/docs/SimbrainDocs.html).
-
-For information on installing Simbrain, see [[these installation notes | installation]].
+This wiki mostly contains notes for those helping with simbrain development. More general information is at [www.simbrain.net](www.simbrain.net)
 
 ## Running from source
 
