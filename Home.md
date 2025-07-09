@@ -13,7 +13,3 @@ Information on [[creating and submitting pull requests | Submitting-a-pull-reque
 ## Custom simulations
 
 Creating a [[custom simulation | Creating a Custom Simulation]]
-
-## Developer Notes
-
-Information on [[adding new networks, neurons, etc. |Adding-new-Network-Types,-Neuron-Types,-etc.]] (and other components).
