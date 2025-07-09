@@ -6,7 +6,7 @@ Note you will have to have java, git, and an IDE installed.  For more on this fo
 
 ## Setting up your custom simulation
 
-To set up your custom simulation you will go to the simulation package (see below), which contains a set of simulations, each in its own directory.  These directories contain various files,  one of which is a main simulation file that extends and "registered" by [RegisteredSimulation](https://github.com/simbrain/simbrain/blob/master/src/org/simbrain/custom_sims/RegisteredSimulation.java).  To create your own simulation you can just copy and paste an existing one, and modify it.  The code in these packages is fairly self-explanatory and should be enough to get you started.  But feel free to post to the [forum](http://simbrain.963258.n4.nabble.com/)!
+To set up your custom simulation you will go to the simulation package (see below), which contains a set of simulations, each in its own directory.  These directories contain various files,  one of which is a main simulation file that extends and "registered" by [RegisteredSimulations](https://github.com/simbrain/simbrain/blob/Simbrain4/src/main/kotlin/org/simbrain/custom_sims/RegisteredSimulations.kt).  To create your own simulation you can just copy and paste an existing one, and modify it.  The code in these packages is fairly self-explanatory and should be enough to get you started.  But feel free to post to the [forum](http://simbrain.963258.n4.nabble.com/)!
 
 In steps:
 
