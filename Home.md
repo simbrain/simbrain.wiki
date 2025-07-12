@@ -9,7 +9,3 @@ Information on [[how to obtain and run the Simbrain source code | Running-From-S
 ## Submitting pull requests
 
 Information on [[creating and submitting pull requests | Submitting-a-pull-request]].
-
-## Custom simulations
-
-Creating a [[custom simulation | Creating a Custom Simulation]]
