@@ -1,5 +1,3 @@
-# Creating Custom Simulations in Simbrain
-
 Simbrain provides a powerful environment for creating custom simulations using Kotlin or Java. This allows for a high degree of flexibility and control over your simulations, enabling you to go beyond the built-in GUI tools.
 
 ## Getting Started
